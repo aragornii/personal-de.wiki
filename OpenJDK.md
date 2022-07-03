@@ -26,5 +26,15 @@ openjdk 18.0.1.1 2022-04-22
 OpenJDK Runtime Environment (build 18.0.1.1+2-6)
 OpenJDK 64-Bit Server VM (build 18.0.1.1+2-6, mixed mode, sharing)
 ```
-# Update
 # Uninstall
+1. Delete the `jdk-18.0.1.1` in `D:\OpenJDK\`.
+2. Remove the `%JAVA_HOME%` and `D:\OpenJDK\jdk-18.0.1.1\bin in the 'Path' existing system variable.
+3. Remove the `JAVA_HOME` system variable.
+
+Open an elevated PowerShell and confirm OpenJDK is uninstalled by running `java --version`; you must get the following error message:
+```
+java : The term 'java' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+```
+# Update
+Follow the steps in the uninstall chapter to uninstall Open JDK and install the new version following the steps in the install chapter. [text text](uninstall)
