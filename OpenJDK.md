@@ -1,4 +1,4 @@
-OpenJDK is... write something about what is.
+OpenJDK is a free and open-source implementation of the Java Platform, Standard Edition.
 
 **Official website:** https://openjdk.org/  
 **Official download website:** https://jdk.java.net/ 
@@ -27,6 +27,7 @@ OpenJDK Runtime Environment (build 18.0.1.1+2-6)
 OpenJDK 64-Bit Server VM (build 18.0.1.1+2-6, mixed mode, sharing)
 ```
 # Uninstall
+## Windows
 1. Delete the `jdk-18.0.1.1` in `D:\OpenJDK\`.
 2. Remove the `%JAVA_HOME%` and `D:\OpenJDK\jdk-18.0.1.1\bin in the 'Path' existing system variable.
 3. Remove the `JAVA_HOME` system variable.
@@ -37,4 +38,5 @@ java : The term 'java' is not recognized as the name of a cmdlet, function, scri
 the spelling of the name, or if a path was included, verify that the path is correct and try again.
 ```
 # Update
+## Windows
 Follow the steps in the [uninstall section](#uninstall) to uninstall Open JDK and install a newer version following the steps in the [install section](#install).
