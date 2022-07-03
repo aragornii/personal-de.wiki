@@ -37,4 +37,4 @@ java : The term 'java' is not recognized as the name of a cmdlet, function, scri
 the spelling of the name, or if a path was included, verify that the path is correct and try again.
 ```
 # Update
-Follow the steps in the uninstall chapter to uninstall Open JDK and install the new version following the steps in the install chapter. [text text](#install)
+Follow the steps in the [uninstall section](#uninstall) to uninstall Open JDK and install a newer version following the steps in the [install section](#install).
