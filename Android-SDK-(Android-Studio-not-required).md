@@ -12,4 +12,6 @@ In this page we will go through the installation of the Android SDK using the An
 1. Download the SDK tools package for Windows `commandlinetools-win-8512546_latest.zip` from https://developer.android.com/studio.
 2. Create in your preferred folder/drive (e.g. `D:\`) the following folders (`D:\Android\cmdline-tools\latest\`).
 3. Unzip the folders `bin` and `lib` and the files `NOTICE.txt` and `source.properties`, of the downloaded file, into the `D:\Android\cmdline-tools\latest\` folder created in the previous step.
-4. dasdasdasd
+4. Create a new system variable named `ANDROID_SDK_ROOT` pointing to `D:\Android\cmdline-tools\latest`.
+4. Create a new system variable named `ANDROID_HOME` pointing to `D:\Android`.
+5. Edit the existing 'Path' system variable adding `%ANDROID_SDK_ROOT%`, `%ANDROID_HOME%` and `D:\Android\cmdline-tools\latest\bin`.
