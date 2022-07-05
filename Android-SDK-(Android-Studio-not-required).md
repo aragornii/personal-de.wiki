@@ -24,3 +24,7 @@ Check if the `ANDROID_HOME` system variable is properly set by running `echo $en
 ```
 D:\Android
 ```
+Also, run `sdkmanager --version` to verify if the Android Command Line Tools are successfully installed; you must get the following output:
+```
+7.0
+```
