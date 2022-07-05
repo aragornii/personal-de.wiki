@@ -28,4 +28,12 @@ Also, run `sdkmanager --version` to verify if the Android Command Line Tools are
 ```
 7.0
 ```
-You can run `sdkmanager --list` to list all the packages that can be installed. Run `sdkmanager “platforms;android-33” “platform-tools” “build-tools;33.0.0”` to install the basic packages needed to operate.
+You can run `sdkmanager --list` to list all the packages that can be installed. Run `sdkmanager “platforms;android-33” “platform-tools” “build-tools;33.0.0”` to install the basic packages needed to operate. At this point, if you run `sdkmanager --list_installed` in an elevated PowerShell you must get the following output:
+```
+Installed packages:=====================] 100% Fetch remote repository...
+  Path                 | Version | Description                | Location
+  -------              | ------- | -------                    | -------
+  build-tools;33.0.0   | 33.0.0  | Android SDK Build-Tools 33 | build-tools\33.0.0
+  platform-tools       | 33.0.2  | Android SDK Platform-Tools | platform-tools
+  platforms;android-33 | 1       | Android SDK Platform 33    | platforms\android-33
+```
