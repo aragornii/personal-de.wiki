@@ -28,3 +28,4 @@ Also, run `sdkmanager --version` to verify if the Android Command Line Tools are
 ```
 7.0
 ```
+You can run `sdkmanager --list` to list all the packages that can be installed. Run `sdkmanager “platforms;android-33” “platform-tools” “build-tools;33.0.0”` to install the basic packages needed to operate.
