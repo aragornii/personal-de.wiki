@@ -43,6 +43,9 @@ Installed packages:=====================] 100% Fetch remote repository...
 ```
 
 8. Run `sdkmanager --install "system-images;android-33;google_apis;x86_64"` to install the selected Android system image (the download is approximately 4GB and it could take a few minutes depending on the internet connection speed).
-9. 
+9. Edit the existing 'Path' system variable adding `D:\Android\emulator`.
 
-Add emulator to the path.
+Check that the emulator is properly installed by running `emulator --version` in an elevated PowerShell; you must get the following output:
+```
+INFO    | Android emulator version 31.2.10.0 (build_id 8420304) (CL:N/A)
+```
